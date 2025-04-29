@@ -1,6 +1,3 @@
-# ➡️ **Short polling**.
-
-
 ## 📚 Why is it "short polling"?
 
 - **Short polling** = the frontend sends a request to the server at **regular intervals** (e.g., every 5 seconds).
