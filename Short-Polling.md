@@ -1,6 +1,5 @@
 # ➡️ **Short polling**.
 
----
 
 ## 📚 Why is it "short polling"?
 
